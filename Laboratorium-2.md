@@ -33,4 +33,6 @@ roslaunch ao_dh zadany.launch
 Model robota ruchomego należy użyć komendy 
 roslaunch ao_dh ruch.launch 
 Aby zamienić dh na urdf 
-`v`./devel/lib/zadanie2/zamiana  ?
+`v`
+***
+./devel/lib/zadanie2/zamiana  ?
