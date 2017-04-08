@@ -28,6 +28,9 @@ Wizualizacja modelu dynamicznego.
 
 ![](http://i66.tinypic.com/nmcl89.png)
 # Uruchamianie
+W katalogu catkin_ws wydać polecenie:
+> source devel/setup.bash
+
 Model robota statycznego-należy użyć komendy 
 
 > roslaunch zadanie2 static.launch 
@@ -37,5 +40,5 @@ Model robota ruchomego należy użyć komendy
 > roslaunch zadanie2 dynamic.launch 
 
 Aby zamienić dh na urdf (RPY)
-w katalogu catkin_ws (po zbudowaniu całego pakietu poleceniem catkin_make) wpisujemy polecenie:
+w katalogu catkin_ws (po inicjalizacji przestrzeni roboczej poleceniem catkin_make) wpisujemy polecenie:
 > ./devel/lib/zadanie2/convert 
