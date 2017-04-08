@@ -36,6 +36,6 @@ Model robota ruchomego należy użyć komendy
 
 > roslaunch zadanie2 dynamic.launch 
 
-Aby zamienić dh na urdf 
-W katalogu catkin_ws (po zbudowaniu całego pakietu poleceniem catkin_make) wpisujemy polecenie:
+Aby zamienić dh na urdf (RPY)
+w katalogu catkin_ws (po zbudowaniu całego pakietu poleceniem catkin_make) wpisujemy polecenie:
 > ./devel/lib/zadanie2/convert 
