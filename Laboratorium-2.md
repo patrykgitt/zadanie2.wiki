@@ -30,11 +30,11 @@ Wizualizacja modelu dynamicznego.
 # Uruchamianie
 Model robota statycznego-należy użyć komendy 
 
-> roslaunch ao_dh zadany.launch 
+> roslaunch zadanie2 static.launch 
 
 Model robota ruchomego należy użyć komendy 
 
-> roslaunch ao_dh ruch.launch 
+> roslaunch zadanie2 dynamic.launch 
 
 Aby zamienić dh na urdf 
 
