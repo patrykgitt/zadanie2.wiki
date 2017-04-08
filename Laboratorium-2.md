@@ -18,7 +18,7 @@ Wizualizacja modelu statycznego.
 * launch/dynamic.launch
 
 Wizualizacja modelu dynamicznego.
-# Diagram
+# Diagram robota w urdf
 ![](http://i65.tinypic.com/oi7vc.jpg)
 # Komunikacja
 * Dynamiczny
@@ -29,8 +29,13 @@ Wizualizacja modelu dynamicznego.
 ![](http://i66.tinypic.com/nmcl89.png)
 # Uruchamianie
 Model robota statycznego-należy użyć komendy 
+
 > roslaunch ao_dh zadany.launch 
+
 Model robota ruchomego należy użyć komendy 
+
 > roslaunch ao_dh ruch.launch 
+
 Aby zamienić dh na urdf 
+
 > ./devel/lib/zadanie2/zamiana  ?
