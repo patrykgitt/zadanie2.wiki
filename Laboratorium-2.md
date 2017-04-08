@@ -18,14 +18,16 @@ Wizualizacja modelu statycznego.
 * launch/dynamic.launch
 
 Wizualizacja modelu dynamicznego.
-#Diagram
+# Diagram
 ![](http://i65.tinypic.com/oi7vc.jpg)
-#Komunikacja
+# Komunikacja
 * Dynamiczny
+
 ![](http://i65.tinypic.com/2rfzyir.jpg)
 * Statyczny
+
 ![](http://i66.tinypic.com/nmcl89.png)
-#Uruchamianie
+# Uruchamianie
 Model robota statycznego-należy użyć komendy 
 roslaunch ao_dh zadany.launch 
 Model robota ruchomego należy użyć komendy 
